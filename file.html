@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Accessing Values with DOM</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      margin-top: 50px;
+      background-color: #f4f4f9;
+    }
+    input {
+      padding: 10px;
+      font-size: 16px;
+      border-radius: 5px;
+      border: 1px solid #ccc;
+      margin: 5px;
+    }
+    button {
+      padding: 10px 20px;
+      background-color: #4CAF50;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+    button:hover {
+      background-color: #45a049;
+    }
+    #output {
+      margin-top: 20px;
+      font-size: 18px;
+      color: #333;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>🎯 Access Values Using DOM</h1>
+  <p>Enter your name and age below:</p>
+
+  <input type="text" id="nameInput" placeholder="Enter your name">
+  <input type="number" id="ageInput" placeholder="Enter your age">
+  <br>
+  <button onclick="showValues()">Show Values</button>
+
+  <div id="output"></div>
+
+  <script>
+    // Function to access values using DOM
+    function showValues() {
+      // Access input values by ID
+      let nameValue = document.getElementById("nameInput").value;
+      let ageValue = document.getElementById("ageInput").value;
+
+      // Display values in the output div
+      document.getElementById("output").innerHTML = 
+        "👋 Hello, " + nameValue + "! You are " + ageValue + " years old.";
